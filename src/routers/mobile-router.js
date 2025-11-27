@@ -29,6 +29,13 @@ mobileRouts.get(
   apiKeyMiddleware,
   PractitionerController.getAllPractitionerAktifByPoliMobile
 );
+
+mobileRouts.get(
+  "/mobile/practitioner/:uuid",
+  apiKeyMiddleware,
+  PractitionerController.getPractitionerByIdMobile
+);
+
 mobileRouts.get(
   "/mobile/provinsi",
   apiKeyMiddleware,
