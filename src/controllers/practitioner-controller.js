@@ -148,6 +148,20 @@ export default class PractitionerController {
     }
   }
 
+  static async getPractitionerByIdMobile(req, res, nextFunction) {
+    try {
+      const uuid = req.params.uuid;
+      const faskes_uuid = req.headers.faskes_uuid;
+      const result = await PractitionerService.getPractitionerById({
+        uuid,
+        faskes_uuid,
+      });
+      res.status(200).json(result);
+    } catch (error) {
+      nextFunction(error);
+    }
+  }
+
   static async deletePractitioner(req, res, nextFunction) {
     try {
       const result = await PractitionerService.deletePractitioner({

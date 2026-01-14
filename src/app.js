@@ -28,6 +28,7 @@ app.use(
     "/api/v3/datamaster/mobile/faskes/:uuid",
     "/api/v3/datamaster/mobile/faskes",
     "/api/v3/datamaster/mobile/lokasi/poli/aktif",
+    "/api/v3/datamaster/mobile/practitioner/:uuid",
     "/api/v3/datamaster/mobile/practitioner/poli/aktif",
     "/api/v3/datamaster/mobile/provinsi",
     "/api/v3/datamaster/mobile/kabupaten",

@@ -410,6 +410,27 @@ export default class PractitionerRepository extends BaseRePosiotry {
           },
         ],
       },
+      include: [
+        {
+          association: pegawaiXpractitioner,
+          attributes: [
+            "id",
+            "uuid",
+            "name",
+            "nik",
+            "tipe",
+            "first_title",
+            "last_title",
+            "tanggal_lahir",
+            "gender",
+            "status",
+            "created_at",
+            "updated_at",
+            "deleted_at",
+          ],
+          required: true,
+        },
+      ],
       attributes: [
         "uuid",
         "faskes_uuid",
